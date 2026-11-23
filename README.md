@@ -19,6 +19,12 @@ The final analysis will be presented through an interactive web application buil
 - Apply appropriate data preprocessing techniques using Scikit-learn pipelines.
 - Create meaningful visualizations to communicate findings.
 - Develop an interactive Streamlit application to present the analysis.
+- ### Answer questions:
+   - When are bikes most frequently rented?
+   - What factors influence rental activity?
+   - How do weather conditions affect demand?
+   - How do customer behaviors differ?
+   - What are the seasonal patterns?
 
 ## 📂 Dataset
 
